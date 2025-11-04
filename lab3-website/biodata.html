@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; }
+
+        .container { display:flex; flex-direction:column; background-color:#1a1a1a; min-height:100vh; color:white; }
+        .logo { display:flex; justify-content:center; align-items:center; background:#00aaff; min-height:90px; font-size:24px; font-weight:bold; }
+
+        .navigation { display:flex; justify-content:center; align-items:center; background:#0099dd; gap:40px; min-height:50px; margin-top:10px; }
+        .navigation a { text-decoration:none; color:white; font-weight:bold; font-size:18px; }
+
+        .header { display:flex; justify-content:center; align-items:center; background:#00aaff; min-height:120px; margin-top:10px; font-size:22px; font-weight:bold; }
+
+        .content { display:flex; flex-direction:row; flex-grow:1; margin-top:10px; padding:0 10px; gap:10px; }
+        .side_bar { flex-basis:20%; background:#0088cc; padding:15px; border-radius:5px; }
+        .body_area { flex-basis:75%; background:#006699; padding:20px; border-radius:5px; }
+
+        .info-table { width:100%; border-collapse:collapse; }
+        .info-table td { padding:8px; border-bottom:1px solid rgba(255,255,255,0.3); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="logo">Mukesh Personal Website</div>
+
+    <div class="navigation">
+        <a href="index.html">Home</a>
+        <a href="biodata.html">Biodata</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="campus.html">Campus Life</a>
+    </div>
+
+    <div class="header">My Biodata</div>
+
+    <div class="content">
+
+        <div class="side_bar">
+            <h3>Menu</h3>
+            <p><a href="index.html" style="color:white;">Home</a></p>
+            <p><a href="hobbies.html" style="color:white;">My Hobbies</a></p>
+            <p><a href="campus.html" style="color:white;">Campus Life</a></p>
+        </div>
+
+        <div class="body_area">
+            <h2>Personal Details</h2><br>
+
+            <table class="info-table">
+                <tr><td><strong>Name</strong></td><td>Mukesh Periasamy</td></tr>
+                <tr><td><strong>Date of Birth</strong></td><td>14 October 2002</td></tr>
+                <tr><td><strong>Religion</strong></td><td>Hindu</td></tr>
+                <tr><td><strong>Race</strong></td><td>Indian</td></tr>
+                <tr><td><strong>Address</strong></td><td>No 12 Jalan Sungai Nibong 12, Klang, Valley, Kuala Lumpur</td></tr>
+                <tr><td><strong>Mobile Phone</strong></td><td>+60 16-2830740</td></tr>
+                <tr><td><strong>Social Media</strong></td><td><a href="https://www.instagram.com/mukesh_mp._" style="color:white;" target="_blank">Instagram</a></td></tr>
+                <tr><td><strong>Website / Repo</strong></td><td><a href="https://github.com/ci230048-ship-it/webdev_lab_1" style="color:white;" target="_blank">GitHub Repo</a></td></tr>
+                <tr><td><strong>Course</strong></td><td>Bachelor of Software Engineering, UTHM</td></tr>
+                <tr><td><strong>Programming Skills</strong></td><td>HTML, CSS, JavaScript, Python</td></tr>
+

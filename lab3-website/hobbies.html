@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobbies</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; }
+
+        .container { display:flex; flex-direction:column; background:#1a1a1a; min-height:100vh; color:white; }
+        .logo { display:flex; justify-content:center; align-items:center; background:#00aaff; min-height:90px; font-size:24px; font-weight:bold; }
+
+        .navigation { display:flex; justify-content:center; align-items:center; background:#0099dd; gap:40px; min-height:50px; margin-top:10px; }
+        .navigation a { text-decoration:none; color:white; font-weight:bold; font-size:18px; }
+
+        .header { display:flex; justify-content:center; align-items:center; background:#00aaff; min-height:120px; margin-top:10px; font-size:22px; font-weight:bold; }
+
+        .content { display:flex; margin-top:10px; padding:0 10px; gap:10px; flex-grow:1; }
+        .side_bar { flex-basis:20%; background:#0088cc; padding:15px; border-radius:5px; }
+        .body_area { flex-basis:75%; background:#006699; padding:20px; border-radius:5px; }
+
+
+        .hobby-box { padding:15px; background:#005580; border-radius:5px; margin-bottom:15px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="logo">Mukesh Personal Website</div>
+
+    <div class="navigation">
+        <a href="index.html">Home</a>
+        <a href="biodata.html">Biodata</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="campus.html">Campus Life</a>
+    </div>
+
+    <div class="header">My Hobbies</div>
+
+    <div class="content">
+
+        <div class="side_bar">
+            <h3>Menu</h3>
+            <p><a href="biodata.html" style="color:white;">Biodata</a></p>
+            <p><a href="index.html" style="color:white;">Home</a></p>
+            <p><a href="campus.html" style="color:white;">Campus Life</a></p>
+        </div>
+
+        <div class="body_area">
+            <h2>Things I Enjoy</h2><br>
+
+            <div class="hobby-box">
+                <h3>Coding</h3>
+                <p>I love web development, problem-solving, and building new projects using HTML, CSS, JavaScript, and Python.</p>
+            </div>
+
+            <div class="hobby-box">
+                <h3>Reading</h3>
+                <p>I enjoy reading both fictional books and technical web development materials.</p>
+            </div>
+
+            <div class="hobby-box">
+                <h3>Playing Chess</h3>
+                <p>Chess helps me improve my strategic thinking and planning skills.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer">© 2025 Mukesh Periasamy — UTHM</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Life</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; }
+
+        .container { display:flex; flex-direction:column; background:#1a1a1a; min-height:100vh; color:white; }
+        .logo { display:flex; justify-content:center; align-items:center; background:#00aaff; min-height:90px; font-size:24px; font-weight:bold; }
+
+        .navigation { display:flex; justify-content:center; align-items:center; background:#0099dd; gap:40px; min-height:50px; margin-top:10px; }
+        .navigation a { text-decoration:none; color:white; font-weight:bold; font-size:18px; }
+
+        .header { display:flex; justify-content:center; align-items:center; background:#00aaff; min-height:120px; margin-top:10px; font-size:22px; font-weight:bold; }
+
+        .content { display:flex; margin-top:10px; padding:0 10px; gap:10px; flex-grow:1; }
+        .side_bar { flex-basis:20%; background:#0088cc; padding:15px; border-radius:5px; }
+        .body_area { flex-basis:75%; background:#006699; padding:20px; border-radius:5px; }
+
+        .event-box {
+            background:#005580;
+            padding:15px;
+            border-radius:5px;
+            margin-bottom:20px;
+        }
+
+        .event-box img {
+            width:100%;
+            height:200px;
+            object-fit:cover;
+            border-radius:5px;
+            margin-top:10px;
+            margin-bottom:10px;
+        }
+
+        .event-title {
+            font-size:20px;
+            font-weight:bold;
+            margin-bottom:8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="logo">Mukesh Personal Website</div>
+
+    <div class="navigation">
+        <a href="index.html">Home</a>
+        <a href="biodata.html">Biodata</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="campus.html">Campus Life</a>
+    </div>
+
+    <div class="header">Campus Life Experience</div>
+
+    <div class="content">
+
+        <div class="side_bar">
+            <h3>Menu</h3>
+            <p><a href="index.html" style="color:white;">Home</a></p>
+            <p><a href="biodata.html" style="color:white;">Biodata</a></p>
+            <p><a href="hobbies.html" style="color:white;">Hobbies</a></p>
+        </div>
+
+        <div class="body_area">
+            <h2>My Campus Life Moments</h2><br>
+
+            <!-- First Experience -->
+            <div class="event-box">
+                <div class="event-title">1. Board Member of BKMI (Multimedia)</div>
+                <p>I contributed to multimedia content creation and event coverage for BKMI, managing visuals, videos, and designing promotional posters for events.</p>
+                <img src="images/bkmi.jpeg" alt="BKMI Multimedia Photo">
+            </div>
+
+            <!-- Second Experience -->
+            <div class="event-box">
+                <div class="event-title">2. Joined Explorace Multimedia UTHM</div>
+                <p>I participated in Explorace Multimedia, a competitive activity that involved teamwork, creativity, and multimedia-related challenges around the campus.</p>
+                <img src="images/explorace.jpeg" alt="Explorace UTHM Photo">
+            </div>
+
+            <!-- Third Experience -->
+            <div class="event-box">
+                <div class="event-title">3. Organized Battleground BKMI</div>
+                <p>I helped organize Battleground BKMI, taking care of multimedia promotion, video editing, and event logistics to ensure smooth running of the program.</p>
+                <img src="images/battleground.jpeg" alt="Battleground BKMI Photo">
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer">© 2025 Mukesh Periasamy — UTHM</div>
+
+</div>
+
+</body>
+</html>
